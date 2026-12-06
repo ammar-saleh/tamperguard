@@ -122,3 +122,7 @@ npm run check
 ## License
 
 [MIT](LICENSE) © Ammar Saleh. Security issues: see [SECURITY.md](SECURITY.md). Contributions: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+<p align="center">
+  <a href="https://softmade.dev"><b>TamperGuard</b> by <img src="assets/softmade.svg" alt="" height="24" align="absmiddle"> <b>SoftMade</b></a>
+</p>
